@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: #0A0705;
+  --color-surface: #16110D;
+  --color-ivory: #F4E9DA;
+  --color-muted: #F4E9DA9E;
+  --color-gold: #E2AE78;
+  --color-crimson: #B04030;
+  --color-divider: #F4E9DA24;
+  --color-outline: #F4E9DA47;
+  --color-hairline: #F4E9DA0B;
+  --font-serif: var(--font-bodoni), "Bodoni Moda", Georgia, serif;
+  --font-sans: "Switzer", var(--font-inter), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: #0A0705;
+    color: #F4E9DA;
+  }
+
+  body {
+    background: #0A0705;
+    color: #F4E9DA;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: #E2AE78;
+    color: #0A0705;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.text-stroke-gold {
+  color: transparent;
+  -webkit-text-stroke: 1px #E2AE78;
+}
+
+.text-stroke-marquee {
+  color: transparent;
+  -webkit-text-stroke: 1px #F4E9DA47;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-slow {
+  animation: marquee-scroll 34s linear infinite;
 }
