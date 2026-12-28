@@ -137,7 +137,7 @@ export function Hero() {
               <span>Scroll to taste</span>
             </div>
             <span className="hidden text-[#F4E9DA9E] md:inline">
-              Est. 2007 — Open Daily
+              Avon Park, FL — 6 AM to 3 PM
             </span>
             <span className="text-[#F4E9DA9E]">
               Dutcher&apos;s Diner · Bikers Welcome
@@ -687,11 +687,7 @@ function StatCounter({
   const [val, setVal] = useState(0);
 
   useEffect(() => {
-    if (!inView) return;
-    if (prefersReduced) {
-      setVal(target);
-      return;
-    }
+    if (!inView || prefersReduced) return;
     const ctrl = animate(0, target, {
       duration: 1.5,
       ease: EASE,
@@ -700,10 +696,12 @@ function StatCounter({
     return () => ctrl.stop();
   }, [inView, target, prefersReduced]);
 
+  const displayVal = prefersReduced && inView ? target : val;
+
   return (
     <div ref={ref} className="border-t border-[#F4E9DA24] pt-6">
       <div className="font-serif text-[clamp(56px,6.2vw,92px)] font-normal leading-none tracking-[-0.03em] text-[#F4E9DA]">
-        {val}
+        {displayVal}
         <span className="italic text-[#E2AE78]">{suffix}</span>
       </div>
       <p className="mt-3 text-[15px] leading-[1.5] text-[#F4E9DA9E] md:text-[16px]">
@@ -883,7 +881,7 @@ export function ReserveFinale({ onReserve }: { onReserve: () => void }) {
 
       <div className="relative z-10 flex flex-col items-center px-6 text-center">
         <p className="mb-6 text-[11px] font-medium uppercase tracking-[0.18em] text-[#E2AE78] md:text-[12px]">
-          (08) TONIGHT AT DUTCHER&apos;S
+          (08) TODAY AT DUTCHER&apos;S
         </p>
         <h2 className="font-serif text-[clamp(56px,11vw,148px)] font-normal leading-[0.9] tracking-[-0.035em] text-[#F4E9DA]">
           Your booth
@@ -896,7 +894,7 @@ export function ReserveFinale({ onReserve }: { onReserve: () => void }) {
           </PillButton>
         </div>
         <p className="mt-5 text-[14px] text-[#F4E9DA9E]">
-          Walk-ins &amp; riders welcome all day
+          Walk-ins &amp; riders welcome daily, 6 AM – 3 PM
         </p>
       </div>
 
@@ -956,10 +954,10 @@ export function Footer({ onReserve }: { onReserve: () => void }) {
             <h3 className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
               Visit
             </h3>
-            <p className="text-[#F4E9DA]">[Street Address]</p>
-            <p className="text-[#F4E9DA9E]">[City, State]</p>
+            <p className="text-[#F4E9DA]">1012 W Main St</p>
+            <p className="text-[#F4E9DA9E]">Avon Park, FL 33825</p>
             <a
-              href="https://www.facebook.com/DutchersDiner"
+              href="https://www.google.com/maps/search/?api=1&query=1012+W+Main+St+Avon+Park+FL+33825"
               target="_blank"
               rel="noreferrer"
               className={`mt-1 text-[#F4E9DA] ${linkClass}`}
@@ -972,16 +970,18 @@ export function Footer({ onReserve }: { onReserve: () => void }) {
             <h3 className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
               Hours
             </h3>
-            <p className="text-[#F4E9DA]">Mon – Sat 06:00 – 21:00</p>
-            <p className="text-[#F4E9DA]">Sunday 07:00 – 15:00</p>
-            <p className="text-[#F4E9DA9E]">Bottomless coffee all day</p>
+            <p className="text-[#F4E9DA]">Mon – Sun 06:00 – 15:00</p>
+            <p className="text-[#F4E9DA]">Breakfast served all day</p>
+            <p className="text-[#F4E9DA9E]">Open 7 days a week</p>
           </div>
 
           <div className="flex flex-col gap-3">
             <h3 className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
               Contact
             </h3>
-            <span className="text-[#F4E9DA]">[Phone Number]</span>
+            <a href="tel:+18634538824" className={`text-[#F4E9DA] ${linkClass}`}>
+              (863) 453-8824
+            </a>
             <a
               href="https://www.facebook.com/DutchersDiner"
               target="_blank"

@@ -138,10 +138,8 @@ export function Nav({ onReserve }: { onReserve: () => void }) {
       const now = new Date();
       const hh = now.getHours();
       const mm = now.getMinutes();
-      const day = now.getDay(); // 0 = Sun
       const mins = hh * 60 + mm;
-      const isOpen =
-        day === 0 ? mins >= 7 * 60 && mins < 15 * 60 : mins >= 6 * 60 && mins < 21 * 60;
+      const isOpen = mins >= 6 * 60 && mins < 15 * 60;
       setClock({
         time: `${String(hh).padStart(2, "0")}:${String(mm).padStart(2, "0")}`,
         open: isOpen,
@@ -231,7 +229,7 @@ export function ReserveModal({
   const [name, setName] = useState("");
   const [guests, setGuests] = useState("2");
   const [date, setDate] = useState("");
-  const [time, setTime] = useState("19:00");
+  const [time, setTime] = useState("09:00");
   const [submitted, setSubmitted] = useState(false);
 
   const handleClose = () => {
@@ -271,7 +269,7 @@ export function ReserveModal({
             </button>
 
             <p className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
-              (RESERVE) TONIGHT AT DUTCHER&apos;S
+              (RESERVE) DUTCHER&apos;S · AVON PARK, FL
             </p>
             <h3 className="mt-3 font-serif text-4xl leading-[0.95] tracking-[-0.03em] text-[#F4E9DA] md:text-5xl">
               Save your <em className="italic text-[#E2AE78]">booth.</em>
@@ -285,7 +283,8 @@ export function ReserveModal({
                 <p className="mt-3 text-[15px] leading-relaxed text-[#F4E9DA9E]">
                   Demo request noted for {guests} guest(s)
                   {date ? ` on ${date}` : ""} at {time}. In production this
-                  connects directly to Dutcher&apos;s phone line or booking tool.
+                  connects directly to Dutcher&apos;s at (863) 453-8824 or your
+                  booking tool.
                 </p>
                 <div className="mt-8">
                   <PillButton variant="solid" onClick={handleClose}>
@@ -351,7 +350,7 @@ export function ReserveModal({
                       onChange={(e) => setTime(e.target.value)}
                       className="h-12 border-b border-[#F4E9DA24] bg-[#16110D] text-[15px] text-[#F4E9DA] focus:border-[#E2AE78] focus:outline-none"
                     >
-                      {["08:00", "12:00", "17:30", "19:00", "20:00"].map(
+                      {["07:00", "08:30", "10:00", "11:30", "13:00"].map(
                         (t) => (
                           <option key={t} value={t}>
                             {t}
