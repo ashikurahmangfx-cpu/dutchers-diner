@@ -171,18 +171,18 @@ export const journalStories = [
     date: "AUTUMN · COMMUNITY",
     title: "Friday night bike meet under the neon glow",
     image: asset("/images/interior.jpg"),
-    href: "https://www.facebook.com/DutchersDiner",
+    href: "#visit",
   },
   {
     date: "KITCHEN · CRAFT",
     title: "How we sear a lace-edged smash patty at 425°",
     image: asset("/images/burger.jpg"),
-    href: "https://www.facebook.com/DutchersDiner",
+    href: "#visit",
   },
   {
     date: "SPECIALS · COUNTER",
     title: "Warm lattice apple pie & weekend counter slices",
     image: asset("/images/pie.jpg"),
-    href: "https://www.facebook.com/DutchersDiner",
+    href: "#visit",
   },
 ];

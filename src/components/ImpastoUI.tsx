@@ -115,7 +115,7 @@ export function CircularStamp() {
           className="font-sans uppercase"
         >
           <textPath href="#stampCircle">
-            DUTCHER&apos;S DINER · EST. 2007 · FRESH GRILL ·
+            MY DINER · EST. 2007 · FRESH GRILL ·
           </textPath>
         </text>
       </motion.svg>
@@ -176,7 +176,7 @@ export function Nav({ onReserve }: { onReserve: () => void }) {
         href="#"
         className="font-serif text-[26px] italic leading-none tracking-[-0.02em] text-[#F4E9DA] md:text-[30px]"
       >
-        Dutcher&apos;s<span className="text-[#E2AE78]">°</span>
+        MY Diner<span className="text-[#E2AE78]">°</span>
       </a>
 
       <nav
@@ -269,7 +269,7 @@ export function ReserveModal({
             </button>
 
             <p className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
-              (RESERVE) DUTCHER&apos;S · AVON PARK, FL
+              (RESERVE) MY DINER · CERNOBBIO
             </p>
             <h3 className="mt-3 font-serif text-4xl leading-[0.95] tracking-[-0.03em] text-[#F4E9DA] md:text-5xl">
               Save your <em className="italic text-[#E2AE78]">booth.</em>
@@ -283,8 +283,8 @@ export function ReserveModal({
                 <p className="mt-3 text-[15px] leading-relaxed text-[#F4E9DA9E]">
                   Demo request noted for {guests} guest(s)
                   {date ? ` on ${date}` : ""} at {time}. In production this
-                  connects directly to Dutcher&apos;s at (863) 453-8824 or your
-                  booking tool.
+                  connects directly to MY Diner at 01575385699 or
+                  ashikurahmangfx@gmail.com.
                 </p>
                 <div className="mt-8">
                   <PillButton variant="solid" onClick={handleClose}>
@@ -410,7 +410,7 @@ export function FullMenuModal({
             <div className="flex items-start justify-between gap-4 border-b border-[#F4E9DA24] pb-6">
               <div>
                 <p className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
-                  (MENU) DUTCHER&apos;S DINER · EST. 2007
+                  (MENU) MY DINER · EST. 2007
                 </p>
                 <h3 className="mt-2 font-serif text-4xl leading-none tracking-[-0.03em] text-[#F4E9DA] md:text-6xl">
                   Fresh off <em className="italic text-[#E2AE78]">the iron.</em>

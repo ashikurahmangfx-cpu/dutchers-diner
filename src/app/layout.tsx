@@ -16,7 +16,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Dutcher's Diner — Est. 2007",
+  title: "MY Diner — Est. 2007",
   description:
     "Hand-smashed beef, cast-iron heat, and bottomless coffee. Riders and locals welcome since 2007.",
 };

@@ -137,10 +137,10 @@ export function Hero() {
               <span>Scroll to taste</span>
             </div>
             <span className="hidden text-[#F4E9DA9E] md:inline">
-              Avon Park, FL — 6 AM to 3 PM
+              Cernobbio — 6 AM to 3 PM
             </span>
             <span className="text-[#F4E9DA9E]">
-              Dutcher&apos;s Diner · Bikers Welcome
+              Via Nazario Sauro 6, Cernobbio 22012
             </span>
           </div>
         </motion.div>
@@ -254,7 +254,7 @@ export function Manifesto() {
         <div className="mt-16 flex items-end justify-between gap-8 md:mt-20">
           <div>
             <p className="font-serif text-[22px] italic leading-[1.2] tracking-[-0.01em] text-[#F4E9DA] md:text-[26px]">
-              Dutcher&apos;s Kitchen
+              MY Diner Kitchen
             </p>
             <p className="mt-1.5 text-[11px] font-medium uppercase tracking-[0.18em] text-[#F4E9DA9E] md:text-[12px]">
               FAMILY-RUN DINER · EST. 2007
@@ -614,7 +614,7 @@ export function RoomPortal() {
           <motion.div style={{ scale }} className="relative h-full w-full">
             <Image
               src={asset("/images/interior.jpg")}
-              alt="Dutcher's Diner interior at dusk with red vinyl booths and cruiser motorcycle outside"
+              alt="MY Diner interior at dusk with red vinyl booths and cruiser motorcycle outside"
               fill
               sizes="100vw"
               className="object-cover"
@@ -822,9 +822,7 @@ export function Journal() {
             </h2>
           </div>
           <a
-            href="https://www.facebook.com/DutchersDiner"
-            target="_blank"
-            rel="noreferrer"
+            href="#visit"
             className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#F4E9DA] underline decoration-[#E2AE78] underline-offset-[6px] transition-colors hover:text-[#E2AE78]"
           >
             All stories →
@@ -836,8 +834,6 @@ export function Journal() {
             <a
               key={story.title}
               href={story.href}
-              target="_blank"
-              rel="noreferrer"
               className="group flex flex-col gap-4"
             >
               <div className="relative h-[280px] w-full overflow-hidden rounded-[2px] bg-[#16110D]">
@@ -881,7 +877,7 @@ export function ReserveFinale({ onReserve }: { onReserve: () => void }) {
 
       <div className="relative z-10 flex flex-col items-center px-6 text-center">
         <p className="mb-6 text-[11px] font-medium uppercase tracking-[0.18em] text-[#E2AE78] md:text-[12px]">
-          (08) TODAY AT DUTCHER&apos;S
+          (08) TODAY AT MY DINER
         </p>
         <h2 className="font-serif text-[clamp(56px,11vw,148px)] font-normal leading-[0.9] tracking-[-0.035em] text-[#F4E9DA]">
           Your booth
@@ -910,7 +906,7 @@ export function ReserveFinale({ onReserve }: { onReserve: () => void }) {
         <div className="pointer-events-none absolute left-1/2 top-1/2 h-[220px] w-[220px] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border border-[#F4E9DA24] bg-[#16110D] shadow-[0_30px_80px_rgba(0,0,0,0.85)] md:h-[300px] md:w-[300px]">
           <Image
             src={asset("/images/burger.jpg")}
-            alt="Signature Dutcher's smash burger"
+            alt="Signature MY Diner smash burger"
             fill
             sizes="300px"
             className="object-cover"
@@ -954,10 +950,10 @@ export function Footer({ onReserve }: { onReserve: () => void }) {
             <h3 className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
               Visit
             </h3>
-            <p className="text-[#F4E9DA]">1012 W Main St</p>
-            <p className="text-[#F4E9DA9E]">Avon Park, FL 33825</p>
+            <p className="text-[#F4E9DA]">Via Nazario Sauro 6</p>
+            <p className="text-[#F4E9DA9E]">Cernobbio 22012</p>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=1012+W+Main+St+Avon+Park+FL+33825"
+              href="https://www.google.com/maps/search/?api=1&query=Via+Nazario+Sauro+6,+Cernobbio+22012"
               target="_blank"
               rel="noreferrer"
               className={`mt-1 text-[#F4E9DA] ${linkClass}`}
@@ -979,16 +975,14 @@ export function Footer({ onReserve }: { onReserve: () => void }) {
             <h3 className="text-[12px] font-medium uppercase tracking-[0.18em] text-[#E2AE78]">
               Contact
             </h3>
-            <a href="tel:+18634538824" className={`text-[#F4E9DA] ${linkClass}`}>
-              (863) 453-8824
+            <a href="tel:01575385699" className={`text-[#F4E9DA] ${linkClass}`}>
+              01575385699
             </a>
             <a
-              href="https://www.facebook.com/DutchersDiner"
-              target="_blank"
-              rel="noreferrer"
+              href="mailto:ashikurahmangfx@gmail.com"
               className={`text-[#F4E9DA] ${linkClass}`}
             >
-              Message on Facebook
+              ashikurahmangfx@gmail.com
             </a>
             <span className="text-[#F4E9DA9E]">
               Group rides &amp; private tables
@@ -1000,38 +994,27 @@ export function Footer({ onReserve }: { onReserve: () => void }) {
               Follow
             </h3>
             <a
-              href="https://www.facebook.com/DutchersDiner"
-              target="_blank"
-              rel="noreferrer"
+              href="mailto:ashikurahmangfx@gmail.com"
               className={`text-[#F4E9DA] ${linkClass}`}
             >
-              Facebook ↗
+              Email us ↗
             </a>
             <a href={asset("/studio")} className={`text-[#F4E9DA] ${linkClass}`}>
               Menu Studio ↗
             </a>
-            <div className="mt-3 relative h-20 w-20 overflow-hidden rounded-sm border border-[#F4E9DA24] bg-[#F4E9DA]">
-              <Image
-                src={asset("/images/logo.jpg")}
-                alt="Dutcher's Diner logo"
-                fill
-                sizes="80px"
-                className="object-contain p-1 mix-blend-multiply"
-              />
-            </div>
           </div>
         </div>
 
         {/* Row 3: Giant Centered Italic Wordmark */}
         <div className="select-none overflow-hidden text-center">
           <div className="font-serif text-[clamp(72px,18vw,260px)] font-normal italic leading-[0.95] tracking-[-0.04em] text-[#F4E9DA]">
-            Dutcher&apos;s
+            MY Diner
           </div>
         </div>
 
         {/* Row 4: Legal & Sitemap Bar */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-[#F4E9DA24] pt-8 text-[14px] text-[#F4E9DA9E] md:flex-row">
-          <p>© 2026 Dutcher&apos;s Diner</p>
+          <p>© 2026 MY Diner</p>
           <nav
             aria-label="Footer"
             className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[12px] font-medium uppercase tracking-[0.18em]"
